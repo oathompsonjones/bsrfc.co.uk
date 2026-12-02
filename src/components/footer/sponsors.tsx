@@ -53,6 +53,7 @@ import priceBailey from "assets/images/sponsors/Price Bailey.png";
 import recruitAbility from "assets/images/sponsors/Recruit Ability.png";
 import russelProperty from "assets/images/sponsors/Russel Property.png";
 import sbCivils from "assets/images/sponsors/SB Civils.png";
+import smartMerchants from "assets/images/sponsors/Smart Merchants.png";
 import spencerFellow from "assets/images/sponsors/Spencer Fellows.png";
 import steelBuilders from "assets/images/sponsors/Steel Builders.png";
 import stiga from "assets/images/sponsors/Stiga.png";
@@ -300,6 +301,11 @@ const sponsors: Sponsor[] = [
         link: "https://sbcivils.co.uk",
         logo: sbCivils,
         name: "SB Civils",
+    },
+    {
+        link: "https://smartmerchants.co.uk",
+        logo: smartMerchants,
+        name: "Smart Merchants",
     },
     {
         link: "https://spencerfellows.co.uk",
